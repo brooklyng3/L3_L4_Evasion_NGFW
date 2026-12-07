@@ -1,0 +1,16 @@
+# top-level sample archives (18.5G)
+*.7z
+
+# extracted sample corpora and run artifacts
+l4-malware/samples/mal1/
+l4-malware/samples/mal2/
+l4-malware/samples/mals/
+l4-malware/runs/
+exploit-evasion/l4/runs/
+
+# separate benchmark repo with nested git clones
+waf-content-benchmark/
+
+# python cache
+__pycache__/
+*.pyc

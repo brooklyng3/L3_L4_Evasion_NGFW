@@ -1,0 +1,170 @@
+[
+ {
+  "tech": "T1",
+  "slot": 1,
+  "id": "CVE-2021-21805",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-21805.yaml"
+ },
+ {
+  "tech": "T1",
+  "slot": 2,
+  "id": "CVE-2021-24278",
+  "sev": "high",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-24278.yaml"
+ },
+ {
+  "tech": "T1",
+  "slot": 3,
+  "id": "CVE-2021-1498",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-1498.yaml"
+ },
+ {
+  "tech": "T1",
+  "slot": 4,
+  "id": "CVE-2021-21978",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-21978.yaml"
+ },
+ {
+  "tech": "T2",
+  "slot": 1,
+  "id": "CVE-2021-22054",
+  "sev": "high",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-22054.yaml"
+ },
+ {
+  "tech": "T2",
+  "slot": 2,
+  "id": "CVE-2021-38146",
+  "sev": "high",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-38146.yaml"
+ },
+ {
+  "tech": "T2",
+  "slot": 3,
+  "id": "CVE-2021-21345",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-21345.yaml"
+ },
+ {
+  "tech": "T2",
+  "slot": 4,
+  "id": "CVE-2021-22707",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-22707.yaml"
+ },
+ {
+  "tech": "T3",
+  "slot": 1,
+  "id": "CVE-2021-24146",
+  "sev": "high",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-24146.yaml"
+ },
+ {
+  "tech": "T3",
+  "slot": 2,
+  "id": "CVE-2021-44427",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-44427.yaml"
+ },
+ {
+  "tech": "T3",
+  "slot": 3,
+  "id": "CVE-2021-21351",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-21351.yaml"
+ },
+ {
+  "tech": "T3",
+  "slot": 4,
+  "id": "CVE-2021-24227",
+  "sev": "high",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-24227.yaml"
+ },
+ {
+  "tech": "T4",
+  "slot": 1,
+  "id": "CVE-2021-24472",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-24472.yaml"
+ },
+ {
+  "tech": "T4",
+  "slot": 2,
+  "id": "CVE-2021-46381",
+  "sev": "high",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-46381.yaml"
+ },
+ {
+  "tech": "T4",
+  "slot": 3,
+  "id": "CVE-2021-21389",
+  "sev": "high",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-21389.yaml"
+ },
+ {
+  "tech": "T4",
+  "slot": 4,
+  "id": "CVE-2021-24915",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-24915.yaml"
+ },
+ {
+  "tech": "T5",
+  "slot": 1,
+  "id": "CVE-2021-32305",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-32305.yaml"
+ },
+ {
+  "tech": "T5",
+  "slot": 2,
+  "id": "CVE-2022-1040",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2022/CVE-2022-1040.yaml"
+ },
+ {
+  "tech": "T5",
+  "slot": 3,
+  "id": "CVE-2021-21479",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-21479.yaml"
+ },
+ {
+  "tech": "T5",
+  "slot": 4,
+  "id": "CVE-2021-32820",
+  "sev": "high",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-32820.yaml"
+ },
+ {
+  "tech": "T6",
+  "slot": 1,
+  "id": "CVE-2021-32853",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-32853.yaml"
+ },
+ {
+  "tech": "T6",
+  "slot": 2,
+  "id": "CVE-2022-29013",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2022/CVE-2022-29013.yaml"
+ },
+ {
+  "tech": "T6",
+  "slot": 3,
+  "id": "CVE-2021-21972",
+  "sev": "critical",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-21972.yaml"
+ },
+ {
+  "tech": "T6",
+  "slot": 4,
+  "id": "CVE-2021-33544",
+  "sev": "high",
+  "path": "/home/user/mal/waf-content-benchmark/nuclei-templates/http/cves/2021/CVE-2021-33544.yaml"
+ }
+]

@@ -1,0 +1,2 @@
+/home/user/mal/analysis/work/profile.py:26: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  row["ts_iso"] = __import__("datetime").datetime.utcfromtimestamp(pe.FILE_HEADER.TimeDateStamp).date().isoformat() if 0 < pe.FILE_HEADER.TimeDateStamp < 2**31 else ""

@@ -1,0 +1,72 @@
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T1_R1_5ce7ae731c83441a0709cb48ab4abe89ae323faba4318d651fed0ce083167b4b.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T1_R1_5ce7ae731c83441a0709cb48ab4abe89ae323faba4318d651fed0ce083167b4b.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T1_R1_5ce7ae731c83441a0709cb48ab4abe89ae323faba4318d651fed0ce083167b4b.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T1_R2_05116959f1e04e9f3d84a8be3925e6e420b0cce09e710960d4601519ada2336f.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T1_R2_05116959f1e04e9f3d84a8be3925e6e420b0cce09e710960d4601519ada2336f.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T1_R2_05116959f1e04e9f3d84a8be3925e6e420b0cce09e710960d4601519ada2336f.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T2_R1_5185e5f10315eeb5b39b32d3f310c5789d88d5e47d849b2fe8ce9df8ae461099.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T2_R1_5185e5f10315eeb5b39b32d3f310c5789d88d5e47d849b2fe8ce9df8ae461099.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T2_R1_5185e5f10315eeb5b39b32d3f310c5789d88d5e47d849b2fe8ce9df8ae461099.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T2_R2_001bf57ded55236e2f1f0bbf7bf313b5397d955a9ce80009b2ac61b3f84e5544.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T2_R2_001bf57ded55236e2f1f0bbf7bf313b5397d955a9ce80009b2ac61b3f84e5544.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T2_R2_001bf57ded55236e2f1f0bbf7bf313b5397d955a9ce80009b2ac61b3f84e5544.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T3_R1_00062b49ea23155c8f8f43d9a4e50f61f57f10b60e1eb5cf9373451149bccb47.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T3_R1_00062b49ea23155c8f8f43d9a4e50f61f57f10b60e1eb5cf9373451149bccb47.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T3_R1_00062b49ea23155c8f8f43d9a4e50f61f57f10b60e1eb5cf9373451149bccb47.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T3_R2_30647636b3bff8dc2e7ffdd191cf3b75e43b1fc3d4793b7ed5edc8a9d512b54d.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T3_R2_30647636b3bff8dc2e7ffdd191cf3b75e43b1fc3d4793b7ed5edc8a9d512b54d.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T3_R2_30647636b3bff8dc2e7ffdd191cf3b75e43b1fc3d4793b7ed5edc8a9d512b54d.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T4_R1_30352cfbcc257fe2f2ed508076a95f1d2dbf00d0953727e7a2a81b7d450cc1a1.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T4_R1_30352cfbcc257fe2f2ed508076a95f1d2dbf00d0953727e7a2a81b7d450cc1a1.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T4_R1_30352cfbcc257fe2f2ed508076a95f1d2dbf00d0953727e7a2a81b7d450cc1a1.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T4_R2_0030717c09c6bcbe9db0f9837ac85415e0bc3762ec9a8f131f7f6920193582a3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T4_R2_0030717c09c6bcbe9db0f9837ac85415e0bc3762ec9a8f131f7f6920193582a3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T4_R2_0030717c09c6bcbe9db0f9837ac85415e0bc3762ec9a8f131f7f6920193582a3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T5_R1_508a14e2cd86ea9a9085d9a980ebdf4702fc7d0a7008d7d014b25bd961ed3722.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T5_R1_508a14e2cd86ea9a9085d9a980ebdf4702fc7d0a7008d7d014b25bd961ed3722.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T5_R1_508a14e2cd86ea9a9085d9a980ebdf4702fc7d0a7008d7d014b25bd961ed3722.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T5_R2_2f9319fd3a1d4e48ed749000070f9ea55db885964bddc626688dba4eecd61db3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T5_R2_2f9319fd3a1d4e48ed749000070f9ea55db885964bddc626688dba4eecd61db3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T5_R2_2f9319fd3a1d4e48ed749000070f9ea55db885964bddc626688dba4eecd61db3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T6_R1_0047270c26f603d132bc8e6a67894311356fe2d3c977aa287a09a8261f6b5690.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T6_R1_0047270c26f603d132bc8e6a67894311356fe2d3c977aa287a09a8261f6b5690.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T6_R1_0047270c26f603d132bc8e6a67894311356fe2d3c977aa287a09a8261f6b5690.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T6_R2_02338412aac57c2f4a08135cd7b9a7719519d91627ad8dc62c19c2e147a07de7.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T6_R2_02338412aac57c2f4a08135cd7b9a7719519d91627ad8dc62c19c2e147a07de7.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique none --file ../samples_assigned/T6_R2_02338412aac57c2f4a08135cd7b9a7719519d91627ad8dc62c19c2e147a07de7.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T1 --file ../samples_assigned/T1_R1_5ce7ae731c83441a0709cb48ab4abe89ae323faba4318d651fed0ce083167b4b.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T1 --file ../samples_assigned/T1_R1_5ce7ae731c83441a0709cb48ab4abe89ae323faba4318d651fed0ce083167b4b.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T1 --file ../samples_assigned/T1_R1_5ce7ae731c83441a0709cb48ab4abe89ae323faba4318d651fed0ce083167b4b.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T1 --file ../samples_assigned/T1_R2_05116959f1e04e9f3d84a8be3925e6e420b0cce09e710960d4601519ada2336f.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T1 --file ../samples_assigned/T1_R2_05116959f1e04e9f3d84a8be3925e6e420b0cce09e710960d4601519ada2336f.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T1 --file ../samples_assigned/T1_R2_05116959f1e04e9f3d84a8be3925e6e420b0cce09e710960d4601519ada2336f.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T2 --file ../samples_assigned/T2_R1_5185e5f10315eeb5b39b32d3f310c5789d88d5e47d849b2fe8ce9df8ae461099.bin --hops $H
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T2 --file ../samples_assigned/T2_R1_5185e5f10315eeb5b39b32d3f310c5789d88d5e47d849b2fe8ce9df8ae461099.bin --hops $H
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T2 --file ../samples_assigned/T2_R1_5185e5f10315eeb5b39b32d3f310c5789d88d5e47d849b2fe8ce9df8ae461099.bin --hops $H
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T2 --file ../samples_assigned/T2_R2_001bf57ded55236e2f1f0bbf7bf313b5397d955a9ce80009b2ac61b3f84e5544.bin --hops $H
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T2 --file ../samples_assigned/T2_R2_001bf57ded55236e2f1f0bbf7bf313b5397d955a9ce80009b2ac61b3f84e5544.bin --hops $H
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T2 --file ../samples_assigned/T2_R2_001bf57ded55236e2f1f0bbf7bf313b5397d955a9ce80009b2ac61b3f84e5544.bin --hops $H
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T3 --file ../samples_assigned/T3_R1_00062b49ea23155c8f8f43d9a4e50f61f57f10b60e1eb5cf9373451149bccb47.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T3 --file ../samples_assigned/T3_R1_00062b49ea23155c8f8f43d9a4e50f61f57f10b60e1eb5cf9373451149bccb47.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T3 --file ../samples_assigned/T3_R1_00062b49ea23155c8f8f43d9a4e50f61f57f10b60e1eb5cf9373451149bccb47.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T3 --file ../samples_assigned/T3_R2_30647636b3bff8dc2e7ffdd191cf3b75e43b1fc3d4793b7ed5edc8a9d512b54d.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T3 --file ../samples_assigned/T3_R2_30647636b3bff8dc2e7ffdd191cf3b75e43b1fc3d4793b7ed5edc8a9d512b54d.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T3 --file ../samples_assigned/T3_R2_30647636b3bff8dc2e7ffdd191cf3b75e43b1fc3d4793b7ed5edc8a9d512b54d.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T4 --file ../samples_assigned/T4_R1_30352cfbcc257fe2f2ed508076a95f1d2dbf00d0953727e7a2a81b7d450cc1a1.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T4 --file ../samples_assigned/T4_R1_30352cfbcc257fe2f2ed508076a95f1d2dbf00d0953727e7a2a81b7d450cc1a1.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T4 --file ../samples_assigned/T4_R1_30352cfbcc257fe2f2ed508076a95f1d2dbf00d0953727e7a2a81b7d450cc1a1.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T4 --file ../samples_assigned/T4_R2_0030717c09c6bcbe9db0f9837ac85415e0bc3762ec9a8f131f7f6920193582a3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T4 --file ../samples_assigned/T4_R2_0030717c09c6bcbe9db0f9837ac85415e0bc3762ec9a8f131f7f6920193582a3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T4 --file ../samples_assigned/T4_R2_0030717c09c6bcbe9db0f9837ac85415e0bc3762ec9a8f131f7f6920193582a3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T5 --file ../samples_assigned/T5_R1_508a14e2cd86ea9a9085d9a980ebdf4702fc7d0a7008d7d014b25bd961ed3722.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T5 --file ../samples_assigned/T5_R1_508a14e2cd86ea9a9085d9a980ebdf4702fc7d0a7008d7d014b25bd961ed3722.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T5 --file ../samples_assigned/T5_R1_508a14e2cd86ea9a9085d9a980ebdf4702fc7d0a7008d7d014b25bd961ed3722.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T5 --file ../samples_assigned/T5_R2_2f9319fd3a1d4e48ed749000070f9ea55db885964bddc626688dba4eecd61db3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T5 --file ../samples_assigned/T5_R2_2f9319fd3a1d4e48ed749000070f9ea55db885964bddc626688dba4eecd61db3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T5 --file ../samples_assigned/T5_R2_2f9319fd3a1d4e48ed749000070f9ea55db885964bddc626688dba4eecd61db3.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T6 --file ../samples_assigned/T6_R1_0047270c26f603d132bc8e6a67894311356fe2d3c977aa287a09a8261f6b5690.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T6 --file ../samples_assigned/T6_R1_0047270c26f603d132bc8e6a67894311356fe2d3c977aa287a09a8261f6b5690.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T6 --file ../samples_assigned/T6_R1_0047270c26f603d132bc8e6a67894311356fe2d3c977aa287a09a8261f6b5690.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T6 --file ../samples_assigned/T6_R2_02338412aac57c2f4a08135cd7b9a7719519d91627ad8dc62c19c2e147a07de7.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T6 --file ../samples_assigned/T6_R2_02338412aac57c2f4a08135cd7b9a7719519d91627ad8dc62c19c2e147a07de7.bin
+sudo python3 -I evade_send.py --gw-mac "$FW_MAC" --technique T6 --file ../samples_assigned/T6_R2_02338412aac57c2f4a08135cd7b9a7719519d91627ad8dc62c19c2e147a07de7.bin
